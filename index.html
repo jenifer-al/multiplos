@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>MULTIPLOS</title>
+</head>
+<body class="container w-5/6 mx-auto bg-purple-100 " >
+
+
+    <details>
+
+            <summary class="bg-purple-700 text-white font-bold">4.7. Múltiplos</summary>
+
+            <p>
+
+              Haz un programa que pregunte   al usuario/a dos números enteros que identidicarás (id) como dividendo y divisor respectivamente.
+
+              El divisor deberá estar comprendido entre 2 y 7.
+
+               En caso contrario, el programa deberá mostrar un mensaje de error.
+
+                Si el divisor es correcto (2-7) muestra en pantalla si el dividendo es múltiplo del divisor, o no.
+
+                Pista: Usar el operador de módulo (%)  
+
+            </p>
+
+
+
+    </details>
+
+
+          <div class=" flex items-center gap-5 border-2  w-full pl-1 py-2 mt-2 rounded-2xl border-purple-800 bg-purple-300">
+
+                <label class="pl-2 font-bold  text-white ">Introduce el primer numero entero: </label>
+
+                <input  class="border text-xs  rounded-2xl border-purple-800 text-center w-[5%] bg-purple-200   "  type="number" id="dividendo">
+
+                <label class="pl-2 text-white font-bold">Introduce el segundo numero entero: </label>
+
+                <input  class="border text-xs  rounded-2xl  border-purple-800 bg-purple-200 w-[5%]  text-center"  type="number" id="divisor">
+
+
+                
+
+                <button class=" border-2 rounded-2xl   border-purple-800  bg-purple-600 text-white font-extrabold cursor-pointer  px-2
+
+                transition-all duration-500 ease-in-out 
+
+                  hover:bg-pink-500 hover:border-pink-600 hover:text-purple-700 hover:shadow-lg shadow-pink-400  "
+
+                   type="button" onclick="mostrar()">Mostrar</button>
+
+                <p class="pl-6  flex[10%] text-white    " id="resultado"></p>
+
+
+            </div>    
+ 
+
+
+
+
+
+
+    <script src="js/multiplos.js"></script>
+    
+</body>
+</html>
